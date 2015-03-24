@@ -24,9 +24,9 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - Added love.mousemoved event callback.
 - Added love.mouse.setRelativeMode and love.mouse.getRelativeMode.
 - Added Scancode enums, love.keyboard.getKeyFromScancode, and love.keyboard.getScancodeFromKey.
-- Added love.window.getDisplayName.
+- <del>Added love.window.getDisplayName.
 - <del>Added love.window.minimize.
-- Added love.window.showMessageBox.
+- <del>Added love.window.showMessageBox.
 - Added 'refreshrate' field to the table returned by love.window.getMode.
 - Added love.window.toPixels and love.window.fromPixels.
 - Added love.window.setPosition and love.window.getPosition, and 'x' and 'y' fields to love.window.setMode and t.window in love.conf.
