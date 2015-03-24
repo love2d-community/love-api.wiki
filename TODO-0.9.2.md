@@ -13,8 +13,8 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - <del>Added love.audio.setDopplerScale and love.audio.getDopplerScale.
 - <del>Added optional duration argument to Joystick:setVibration.
 - <del>Added love.joystick.loadGamepadMappings and love.joystick.saveGamepadMappings.
-- Added Joint:setUserData and Joint:getUserData.
-- Added Joint:getBodies.
+- <del>Added Joint:setUserData and Joint:getUserData.
+- <del>Added Joint:getBodies.
 - Added GearJoint:getJoints.
 - Added Contact:getFixtures and Body:getContactList.
 - Added Body:getWorld.
