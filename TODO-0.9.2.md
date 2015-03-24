@@ -1,4 +1,4 @@
-This marks the progress made on the [0.9.2 changelog](love2d.org/wiki/0.9.2). Striked through parts have been added to the API.
+This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wiki/0.9.2). Striked through parts have been added to the API.
 
 - Added Lua 5.3's UTF-8 module (via utf8 = require("utf8")).
 - <del>Added Shader:getExternVariable.
