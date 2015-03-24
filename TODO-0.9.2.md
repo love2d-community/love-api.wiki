@@ -1,5 +1,6 @@
 This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wiki/0.9.2). Striked through parts have been added to the API.
 
+## Additions
 - Added Lua 5.3's UTF-8 module (via utf8 = require("utf8")).
 - <del>Added Shader:getExternVariable.
 - <del>Added several new canvas texture formats.-
@@ -32,11 +33,13 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - Added love.filesystem.isSymlink, love.filesystem.setSymlinksEnabled, and love.filesystem.areSymlinksEnabled.
 - Added love.filesystem.getRealDirectory.
 
+## Deprecations
 - Deprecated SpriteBatch:bind and SpriteBatch:unbind.
 - Deprecated all uses of the name 'FSAA' in favor of 'MSAA'.
 - Deprecated the 'hdrcanvas' graphics feature enum in favor of getCanvasFormats.
 - Deprecated the 'dxt' and 'bc5' graphics feature enums in favor of getCompressedImageFormats.
 
+## Fixes
 - Fixed crashes when love objects are used in multiple threads.
 - Fixed love.filesystem.setIdentity breaking in some situations when called multiple times.
 - Fixed the default love.filesystem identity when in Fused mode in Windows.
@@ -66,8 +69,10 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - Fixed Canvas:getPixel to error if the coordinates are not within the Canvas' size.
 - Fixed detection of compressed textures to work regardless of the file's extension.
 
+## Renamed APIs
 - Renamed all cases of FSAA to MSAA. The FSAA names still exist for backward-compatibility.
 
+## Other changes
 - Updated the Windows executable to automatically prefer the higher performance GPU on nvidia Optimus systems.
 - Updated the --console command-line argument in Windows to open the console before conf.lua is loaded.
 - Updated t.console and the --console command-line argument in Windows to use the existing Console window, if love was launched from one.
