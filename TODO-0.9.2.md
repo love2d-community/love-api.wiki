@@ -15,16 +15,16 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - <del>Added love.joystick.loadGamepadMappings and love.joystick.saveGamepadMappings.
 - <del>Added Joint:setUserData and Joint:getUserData.
 - <del>Added Joint:getBodies.
-- Added GearJoint:getJoints.
+- <del>Added GearJoint:getJoints.
 - Added Contact:getFixtures and Body:getContactList.
-- Added Body:getWorld.
-- Added Body:getJointList.
+- <del>Added Body:getWorld.
+- <del>Added Body:getJointList.
 - Added Body/Contact/Fixture/Joint/World:isDestroyed.
 - Added love.mousemoved event callback.
 - Added love.mouse.setRelativeMode and love.mouse.getRelativeMode.
 - Added Scancode enums, love.keyboard.getKeyFromScancode, and love.keyboard.getScancodeFromKey.
 - Added love.window.getDisplayName.
-- Added love.window.minimize.
+- <del>Added love.window.minimize.
 - Added love.window.showMessageBox.
 - Added 'refreshrate' field to the table returned by love.window.getMode.
 - Added love.window.toPixels and love.window.fromPixels.
