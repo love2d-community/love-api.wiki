@@ -12,7 +12,7 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - <del>Added "mirroredrepeat" wrap mode.
 - <del>Added love.audio.setDopplerScale and love.audio.getDopplerScale.
 - <del>Added optional duration argument to Joystick:setVibration.
-- Added love.joystick.loadGamepadMappings and love.joystick.saveGamepadMappings.
+- <del>Added love.joystick.loadGamepadMappings and love.joystick.saveGamepadMappings.
 - Added Joint:setUserData and Joint:getUserData.
 - Added Joint:getBodies.
 - Added GearJoint:getJoints.
