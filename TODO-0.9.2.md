@@ -28,8 +28,8 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - <del>Added love.window.minimize.
 - <del>Added love.window.showMessageBox.
 - Added 'refreshrate' field to the table returned by love.window.getMode.
-- Added love.window.toPixels and love.window.fromPixels.
-- Added love.window.setPosition and love.window.getPosition, and 'x' and 'y' fields to love.window.setMode and t.window in love.conf.
+- <del>Added love.window.toPixels and love.window.fromPixels.
+- <del>Added love.window.setPosition and love.window.getPosition, and 'x' and 'y' fields to love.window.setMode and t.window in love.conf.
 - Added love.filesystem.isSymlink, love.filesystem.setSymlinksEnabled, and love.filesystem.areSymlinksEnabled.
 - <del>Added love.filesystem.getRealDirectory.
 
