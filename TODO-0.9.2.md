@@ -21,7 +21,7 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - <del>Added Body:getWorld.
 - <del>Added Body:getJointList.
 - Added Body/Contact/Fixture/Joint/World:isDestroyed.
-- Added love.mousemoved event callback.
+- <del>Added love.mousemoved event callback.
 - Added love.mouse.setRelativeMode and love.mouse.getRelativeMode.
 - Added Scancode enums, love.keyboard.getKeyFromScancode, and love.keyboard.getScancodeFromKey.
 - <del>Added love.window.getDisplayName.
@@ -31,7 +31,7 @@ This marks the progress made on the [0.9.2 changelog](https://www.love2d.org/wik
 - Added love.window.toPixels and love.window.fromPixels.
 - Added love.window.setPosition and love.window.getPosition, and 'x' and 'y' fields to love.window.setMode and t.window in love.conf.
 - Added love.filesystem.isSymlink, love.filesystem.setSymlinksEnabled, and love.filesystem.areSymlinksEnabled.
-- Added love.filesystem.getRealDirectory.
+- <del>Added love.filesystem.getRealDirectory.
 
 ## Deprecations
 - Deprecated SpriteBatch:bind and SpriteBatch:unbind.
