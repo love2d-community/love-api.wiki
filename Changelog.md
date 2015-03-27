@@ -1,4 +1,4 @@
-#0.9.2b (in development)
+#0.9.2b
 - Added love.filesystem.mount
 - Added love.filesystem.unmount
 - Added love.filesystem.setSource
