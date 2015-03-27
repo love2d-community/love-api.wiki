@@ -1,5 +1,7 @@
 #0.9.2b (in development)
 - Added love.filesystem.mount
+- Added love.filesystem.unmount
+- Added love.filesystem.setSource
 
 #0.9.2a
 - Fixed require statements
