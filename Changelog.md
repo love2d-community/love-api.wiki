@@ -1,3 +1,6 @@
+#0.9.3c
+- Fixed faulty escape sequence in love.filesystem
+
 #0.9.2b
 - Added love.filesystem.mount
 - Added love.filesystem.unmount
