@@ -1,4 +1,4 @@
-#0.9.2b
+#0.9.2b (in development)
 - Added love.filesystem.mount
 
 #0.9.2a
