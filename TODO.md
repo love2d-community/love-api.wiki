@@ -2,6 +2,6 @@ Some things missing from the API:
 
 - <del>love.window.getTitle
 - <del>love.filesystem.mount
-- love.filesystem.unmount
+- <del>love.filesystem.unmount
 - love.filesystem.setSource
 - love.filesystem.getSourceBaseDirectory
