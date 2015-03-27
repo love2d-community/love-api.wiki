@@ -4,4 +4,4 @@ Some things missing from the API:
 - <del>love.filesystem.mount
 - <del>love.filesystem.unmount
 - <del>love.filesystem.setSource
-- love.filesystem.getSourceBaseDirectory
+- <del>love.filesystem.getSourceBaseDirectory

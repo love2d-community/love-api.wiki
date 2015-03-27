@@ -2,6 +2,7 @@
 - Added love.filesystem.mount
 - Added love.filesystem.unmount
 - Added love.filesystem.setSource
+- Added love.filesystem.setSourceBaseDirectory
 
 #0.9.2a
 - Fixed require statements
