@@ -1,4 +1,4 @@
-#0.9.3d - unreleased
+#0.9.2d - unreleased
 ### Additions
 - Added Thread:isRunning (See [PR #1](https://github.com/rm-code/love-api/pull/1))
 - Added Thread:start variant
@@ -12,7 +12,7 @@
 - Updated love.graphics.newThread (See [PR #1](https://github.com/rm-code/love-api/pull/1))
 - Updated MeshDrawMode
 
-#0.9.3c
+#0.9.2c
 - Fixed faulty escape sequence in love.filesystem
 
 #0.9.2b
