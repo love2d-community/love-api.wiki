@@ -1,4 +1,4 @@
-#0.9.2d - unreleased
+#0.9.2d
 ### Additions
 - Added Thread:isRunning (See [PR #1](https://github.com/rm-code/love-api/pull/1))
 - Added Thread:start variant
