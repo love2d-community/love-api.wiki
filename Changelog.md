@@ -1,3 +1,7 @@
+#0.9.2e - unreleased
+### Fixes
+- Moved getDopplerScale and setDopplerScale from Source to love.audio
+
 #0.9.2d
 ### Additions
 - Added Thread:isRunning (See [PR #1](https://github.com/rm-code/love-api/pull/1))
