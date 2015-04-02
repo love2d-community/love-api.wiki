@@ -2,6 +2,9 @@
 ### Additions
 - Added Thread:isRunning (See [PR #1](https://github.com/rm-code/love-api/pull/1))
 - Added Thread:start variant
+- Added love.graphics.newMesh variant
+- Added love.graphics.push variant
+- Added StackType
 
 ### Fixes
 - Fixed Channel:push (See [PR #1](https://github.com/rm-code/love-api/pull/1))
@@ -12,6 +15,7 @@
 - Updated love.graphics.push
 - Updated love.graphics.newThread (See [PR #1](https://github.com/rm-code/love-api/pull/1))
 - Updated MeshDrawMode
+- Updated CanvasFormat
 
 #0.9.2c
 - Fixed faulty escape sequence in love.filesystem
