@@ -4,7 +4,8 @@
 - Added Thread:start variant
 
 ### Fixes
-- Fixed Channel:push and Channel:supply (See [PR #1](https://github.com/rm-code/love-api/pull/1))
+- Fixed Channel:push (See [PR #1](https://github.com/rm-code/love-api/pull/1))
+- Fixed Channel:supply (See [PR #1](https://github.com/rm-code/love-api/pull/1))
 
 ### Other Changes
 
