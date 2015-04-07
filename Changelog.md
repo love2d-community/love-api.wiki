@@ -16,9 +16,9 @@ functions = {
     { -- Function 1
         name = 'Name of the function',
         description = 'The description of what the function does',
-        variants = {
+NEW --> variants = {
             {
-                description = 'The description detailing what this variant does',
+        NEW --> description = 'The description detailing what this variant does',
                 arguments = { -- (optional)
                     {
                         type = 'The variable type',
