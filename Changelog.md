@@ -1,4 +1,4 @@
-#0.9.2e - unreleased
+#0.9.2e
 ### Additions
 - Added missing Event Constants (see [PR #5](https://github.com/rm-code/love-api/pull/5)) 	
 - Added description fields for variants of love.graphics.push
