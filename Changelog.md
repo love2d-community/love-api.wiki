@@ -1,3 +1,7 @@
+#0.9.2f - unreleased
+### Additions
+- Added missing Mesh:setDrawRange variant
+
 #0.9.2e
 ### Additions
 - Added missing Event Constants (see [PR #5](https://github.com/rm-code/love-api/pull/5)) 	
